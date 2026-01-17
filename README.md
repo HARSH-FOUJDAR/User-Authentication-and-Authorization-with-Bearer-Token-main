@@ -12,9 +12,10 @@ The app is deployed on Render and can be accessed live at:
 
 ---
 
-## 1 Register User API
+## 1 Register User API Post
 
-- Endpoint: POST /auth/register  
+- https://user-authentication-and-authorization-4jn6.onrender.com/auth/register  
+
 - Description: Register a new user. Password will be hashed automatically.  
 - Request Headers:  
   Content-Type: application/json
@@ -48,9 +49,11 @@ The app is deployed on Render and can be accessed live at:
 
 ---
 
-## 2 Login User API
+## 2 Login User API Post
 
-- Endpoint: POST /auth/login  
+- https://user-authentication-and-authorization-4jn6.onrender.com/auth/login  
+
+
 - Description: Login user and get an authentication token.  
 - Request Headers:  
   Content-Type: application/json
@@ -81,7 +84,8 @@ The app is deployed on Render and can be accessed live at:
 
 ## 3 User Profile API
 
-- Endpoint: GET /auth/profile  
+- Endpoint: GET /   https://user-authentication-and-authorization-4jn6.onrender.com/auth/profile  
+
 - Description: Get authenticated user’s profile. Requires Bearer token.  
 - Request Headers:  
   Authorization: Bearer <token>
